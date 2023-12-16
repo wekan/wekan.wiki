@@ -1,3 +1,7 @@
+## WeKan Interview 2023-12-08 starts at 22min 22sec
+
+https://www.youtube.com/watch?v=ke-mbnZM3zE
+
 ## Screenshot of Meteor WeKan
 
 <img src="https://wekan.github.io/wekan-dark-mode.png" width="100%" alt="Meteor WeKan screenshot" />

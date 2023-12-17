@@ -93,6 +93,7 @@
 * [OAuth2](OAuth2), Auth0, GitLab, RocketChat
 * [Oracle OIM on premise using OAuth2](Oracle-OIM)
 * [ADFS 4.0 using OAuth2 and OpenID](ADFS)
+* [Azure AD B2C using OAuth2](B2C)
 * [Nextcloud](Nextcloud)
 * [CAS](CAS) Please test
 * [SAML](SAML) Please test

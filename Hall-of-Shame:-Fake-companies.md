@@ -12,9 +12,9 @@ Problem is, fake companies try to register WeKan these domains, or other domains
 
 - wekan
   - wekan io, virus page
-  - wekan cn, fake company "WeiRong Holdings Ltd" trying to register
+  - wekan cn, fake spam company "WeiRong Holdings Ltd" trying to register
 - xet7
-  - xet7 cn, fake company "WeiRong Holdings Ltd" trying to register
+  - xet7 cn, fake spam company "WeiRong Holdings Ltd" trying to register
 
 Usually those fake companies setup virus webpages, or other fake webpages.
 
@@ -76,3 +76,57 @@ After checking it, we find this name conflict with your company name or trademar
 Kind regards
 
 Martin
+
+## Other spam from spam company "WeiRong Holdings Ltd" of domain 163 com
+
+From jackyoptic at 163 dot com
+
+Re: 2.3USD for 1.25G SFP Module 1310nm 20km DDM Cisco Juniper Compatible GLC-LH-SMD
+
+Hello.
+
+We produce the Fiber Optical Module Transceiver for many years, our SFP module could compatibled Cisco, Aruba, HPE, Juniper Mikrotik ADVA  .... router, switch for many years,
+
+If you need below equipments, please call me.
+
+SFP Optical Transceiver 155M, 1.25G
+
+SFP+ 10G Optical Transceiver
+
+XFP  10G Optical Transceiver
+
+X2  10G Optical Transceiver
+
+25G QSFP+ Optical Transceiver
+
+40G QSFP+ Optical Transceiver
+
+100G QSFP28, CFP, CFP2, CFP4, CXP Optical Transceiver
+
+SFP+ 10G DAC, AOC Cable
+
+QSFP 40G DAC, AOC Cable
+
+QSFP100G DAC, AOC Cable
+
+.... etc
+
+GLC-LH-SMD, 1.25G 1310NM, 10KM, With DDM
+
+$2.3/PC
+
+
+10G SFP+ SR, 10G 850NM  300M  With DDM                        
+
+$4.3/PC
+
+
+All the Optical Transceiver offer 4years warranty, we could offer OEM, print your logo on the labels and offer the SFP code to customer
+
+Our SFP could change the soft code, if you want compatible with Cisco, Finisar, HP, Mikrotik, Juniper, Extreme, HUAWEI, ZTE...., only need change the SFP code, no need keep many stock.
+
+If you need catalog and pricelist, please reply our email, I will send you more information.
+
+Regards,  
+
+Jacky

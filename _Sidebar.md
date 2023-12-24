@@ -21,8 +21,8 @@
 
 # <a name="NotWeKan"></a>Fake: Not WeKan
 
-* [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
-* [NOT related to Wekan](NOT-related-to-Wekan)
+* [Hall of Shame: Fake companies that are not WeKan kanban](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
+* [NOT related to WeKan kanban](NOT-related-to-Wekan)
 
 # <a name="Security"></a>Security
 

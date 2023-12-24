@@ -41,7 +41,7 @@ Zhihai Ning"
 
 ## Fake companies trying to register xet7 domains
 
-## From Hunjun Zhang hunjun_zhang@163.com
+## From Hunjun Zhang, hunjun_zhang at 163 dot com
 
 To whom it concerns,
 

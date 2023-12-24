@@ -79,7 +79,7 @@ Martin
 
 ## Other spam from spam company "WeiRong Holdings Ltd" of domain 163 com
 
-From jackyoptic at 163 dot com
+From: jackyoptic at 163 dot com
 
 Re: 2.3USD for 1.25G SFP Module 1310nm 20km DDM Cisco Juniper Compatible GLC-LH-SMD
 

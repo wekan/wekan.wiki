@@ -33,6 +33,7 @@ To whom it concerns,
 We will register the China domain names "wekan.cn" "wekan.com.cn" "wekan.net.cn" "wekan.org.cn" and internet keyword "wekan" and have submitted our application. We are waiting for Mr. Frank Liu's approval. These CN domains and internet keyword are very important for us to promote our business in China. Although Mr. Frank Liu advised us to change another name, we will persist in this name.
 
 Kind regards
+
 Zhihai Ning
 
 ### 2023-12-18 From chinaregistrar.org.cn

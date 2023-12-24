@@ -19,7 +19,7 @@
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
 * [Results of Survey 2020-01](https://blog.wekan.team/2020/06/results-of-wekan-survey-2020-01/)
 
-# <a name="NotWeKan"></a>Fake: Not WeKan
+# <a name="NotWeKan"></a>Fake: Not WeKan kanban
 
 * [Hall of Shame: Fake companies that are NOT WeKan kanban](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
 * [Others NOT related to WeKan kanban](NOT-related-to-Wekan)

@@ -1,5 +1,7 @@
 # <a name="Wekan"></a>Wekan
 
+- [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
+
 # <a name="General"></a>General
 
 * [Deep Dive Into WeKan](Deep-Dive-Into-WeKan)

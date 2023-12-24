@@ -35,7 +35,7 @@
 ### Fake mobile apps that do not work
 - SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1232167123?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=com.siliconmotion.teamwork) . xet7 has notified them to remove it.
 
-### Hall of Shame: Fake companies trying to register WeKan domains
+## Hall of Shame: Fake companies trying to register WeKan domains
 
 #### 2023-12-18 From ChinaRegistrar
 
@@ -50,4 +50,18 @@ We will register the China domain names "wekan.cn" "wekan.com.cn" "wekan.net.cn"
 Kind regards
 Zhihai Ning"
 
+### From tldschina.com
+
+Dear Manager,
+
+(If you are not the person who in charge of this, please forward this to your CEO, because this is urgent.Thanks!)
+I'm Martin Wang, Services & Operating Manager, from Network Service Company which is the domain name registration center in Shanghai, China.
+
+On December 18, 2023, we received an application from WeiRong Holdings Ltd requested “xet7” as their internet keyword and China (CN) domain names( [xet7.cn/](http://xet7.cn/) [xet7.com.cn/](http://xet7.com.cn/) [xet7.net.cn/](http://xet7.net.cn/) [xet7.org.cn](http://xet7.org.cn/)).
+
+After checking it, we find this name conflict with your company name or trademark. In order to deal with this matter better, we send email to you and confirm whether or not your company have affiliation with this company in china?
+
+Kind regards
+
+Martin
 

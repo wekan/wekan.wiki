@@ -41,6 +41,16 @@ Zhihai Ning"
 
 ## Fake companies trying to register xet7 domains
 
+## From Hunjun Zhang hunjun_zhang@163.com
+
+To whom it concerns,
+
+We will register the China domain names “xet7.cn” "xet7.com.cn" "xet7.net.cn" "xet7.org.cn" and internet keyword "xet7” and have submitted our application. We are waiting for Mr.Martin Wang approval and think these CN domains and internet keyword are very important for our business. Even though Mr.Martin Wang advises us to change another name, we will persist in this name.
+
+Best Regards
+
+Hunjun Zhang
+
 #### From tldschina.com
 
 Dear Manager,

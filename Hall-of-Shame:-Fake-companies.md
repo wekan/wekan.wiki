@@ -18,6 +18,8 @@ We will register the China domain names "wekan.cn" "wekan.com.cn" "wekan.net.cn"
 Kind regards
 Zhihai Ning"
 
+## Fake companies trying to register xet7 domains
+
 #### From tldschina.com
 
 Dear Manager,

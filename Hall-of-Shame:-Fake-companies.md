@@ -130,3 +130,10 @@ If you need catalog and pricelist, please reply our email, I will send you more 
 Regards,  
 
 Jacky
+
+## WeKan Enterprise Solutions
+
+xet7 does not know, what is this company? It is not related to WeKan kanban.
+
+https://www.wekanenterprisesolutions.com
+

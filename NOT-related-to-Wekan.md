@@ -33,3 +33,6 @@ Also: [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-o
 
 ### Kansas
 - Kansas Sampler Foundation https://www.kansassampler.org/wekan/
+
+### Drilling
+- https://www.kopadi.fi/fi/timanttityokalut/poraus/timanttiporakoneet/weka-dks-32-timanttiporakone/

@@ -8,10 +8,13 @@ Lauri Ojansivu has nickname xet7 at many places at Internet, for example:
 
 - https://github.com/xet7
 
-Problem is, fake companies try to register WeKan related domains, or other domains that have these words:
+Problem is, fake companies try to register WeKan these domains, or other domains that have these words:
 
 - wekan
+  - wekan io, virus page
+  - wekan cn, fake company "WeiRong Holdings Ltd" trying to register
 - xet7
+  - xet7 cn, fake company "WeiRong Holdings Ltd" trying to register
 
 Usually those fake companies setup virus webpages, or other fake webpages.
 

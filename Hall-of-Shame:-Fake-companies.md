@@ -1,3 +1,5 @@
+[Other things that are not related to WeKan kanban](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
+
 ## Description
 
 Lauri Ojansivu (xet7) has [trademark to WeKan](https://www.tmdn.org/tmview/#/tmview/detail/FI50202100052006A), as can be seen from bottom of official WeKan webpage https://wekan.github.io
@@ -17,8 +19,6 @@ Problem is, fake companies try to register WeKan these domains, or other domains
   - xet7 cn, fake spam company "WeiRong Holdings Ltd" trying to register
 
 Usually those fake companies setup virus webpages, or other fake webpages.
-
-[Other things that are not related to WeKan kanban](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
 
 ## Fake mobile apps that do not work
 

@@ -1,7 +1,5 @@
 # <a name="Wekan"></a>Wekan
 
-- [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
-
 # <a name="General"></a>General
 
 * [Deep Dive Into WeKan](Deep-Dive-Into-WeKan)
@@ -18,9 +16,13 @@
 * [Team](Team)
 * [Press](Press)
 * [Blog](https://blog.wekan.team)
-* [NOT related to Wekan](NOT-related-to-Wekan)
 * [Wekan vs Trello vs Restyaboard](Wekan-vs-Trello-vs-Restyaboard)
 * [Results of Survey 2020-01](https://blog.wekan.team/2020/06/results-of-wekan-survey-2020-01/)
+
+# <a name="NotWeKan"></a>Fake: Not WeKan
+
+* [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
+* [NOT related to Wekan](NOT-related-to-Wekan)
 
 # <a name="Security"></a>Security
 

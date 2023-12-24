@@ -4,10 +4,18 @@ Lauri Ojansivu has [trademark to WeKan](https://www.tmdn.org/tmview/#/tmview/det
 
 Lauri Ojansivu, as maintainer of WeKan Open Source kanban, has added and removed about [4 million lines of code](https://github.com/wekan/wekan/graphs/contributors) to WeKan since December 2016. All changes to WeKan are at [ChangeLog](https://github.com/wekan/wekan/graphs/contributors). WeKan is used at [most countries of the world](https://wekan.github.com)
 
+Lauri Ojansivu has nickname xet7 at many places at Internet, for example:
+
+- https://github.com/xet7
+
 Problem is, fake companies try to register WeKan related domains, or other domains that have these words:
 
 - wekan
 - xet7
+
+Usually those fake companies setup virus webpages, or other fake webpages.
+
+[Other things that are not related to WeKan kanban](https://github.com/wekan/wekan/wiki/NOT-related-to-Wekan)
 
 ## Fake mobile apps that do not work
 

@@ -135,5 +135,5 @@ Jacky
 
 xet7 does not know, what is this company? It is not related to WeKan kanban.
 
-https://www.wekanenterprisesolutions.com
-
+- https://www.wekanenterprisesolutions.com
+- https://in.linkedin.com/company/wekanenterprisesolutions

@@ -35,9 +35,19 @@ We will register the China domain names "wekan.cn" "wekan.com.cn" "wekan.net.cn"
 Kind regards
 Zhihai Ning
 
-### 2023-12-18 From ChinaRegistrar
+### 2023-12-18 From chinaregistrar.org.cn
 
-chinaregistrar.org.cn received an application from WeiRong Holdings Ltd requested "wekan" as their internet keyword and China (CN) domain names ( wekan.cn/ wekan.com.cn/ wekan.net.cn/ wekan.org.cn).
+Dear Manager,
+
+(If you are not the person who in charge of this, please forward this to your CEO, because this is urgent. Thanks!)This is a formal email.We are the domain registration and solution center in China.
+
+On December 18, 2023, we received an application from WeiRong Holdings Ltd requested “wekan” as their internet keyword and China (CN) domain names( wekan.cn/ wekan.com.cn/ wekan.net.cn/ wekan.org.cn).
+
+After checking it, we find this name conflict with your company name or trademark.In order to deal with this matter better, we send email to you and confirm whether this company is your distributor or business partner in China?
+
+Best Regards
+
+Jason
 
 ## Fake companies trying to register xet7 domains
 

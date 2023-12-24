@@ -1,4 +1,6 @@
-## These are NOT in any way related to Wekan
+Also: [Hall of Shame: Fake companies](https://github.com/wekan/wekan/wiki/Hall-of-Shame:-Fake-companies)
+
+## These are NOT in any way related to WeKan
 
 ### Birds
 - [Weka](https://en.wikipedia.org/wiki/Weka)

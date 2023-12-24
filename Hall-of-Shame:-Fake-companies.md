@@ -1,6 +1,7 @@
 
 ## Fake mobile apps that do not work
-- SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1232167123?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=com.siliconmotion.teamwork) . xet7 has notified them to remove it.
+
+SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1232167123?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=com.siliconmotion.teamwork) . xet7 has notified them to remove it.
 
 ## Fake companies trying to register WeKan domains
 
@@ -31,4 +32,3 @@ After checking it, we find this name conflict with your company name or trademar
 Kind regards
 
 Martin
-

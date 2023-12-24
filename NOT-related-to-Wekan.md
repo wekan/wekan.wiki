@@ -34,3 +34,20 @@
 
 ### Fake mobile apps that do not work
 - SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1232167123?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=com.siliconmotion.teamwork) . xet7 has notified them to remove it.
+
+### Hall of Shame: Fake companies trying to register WeKan domains
+
+#### 2023-12-18 From ChinaRegistrar
+
+chinaregistrar.org.cn received an application from WeiRong Holdings Ltd requested "wekan" as their internet keyword and China (CN) domain names( wekan.cn/ wekan.com.cn/ wekan.net.cn/ wekan.org.cn).
+
+#### 2023-05-22 From Zhihai Ning of WeiRong Holdings Ltd
+
+"To whom it concerns,
+
+We will register the China domain names "wekan.cn" "wekan.com.cn" "wekan.net.cn" "wekan.org.cn" and internet keyword "wekan" and have submitted our application. We are waiting for Mr. Frank Liu's approval. These CN domains and internet keyword are very important for us to promote our business in China. Although Mr. Frank Liu advised us to change another name, we will persist in this name.
+
+Kind regards
+Zhihai Ning"
+
+

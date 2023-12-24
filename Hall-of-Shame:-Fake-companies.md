@@ -138,3 +138,9 @@ xet7 does not know, what is this company? It is not related to WeKan kanban.
 - https://www.wekanenterprisesolutions.com
 - https://www.linkedin.com/company/wekanenterprisesolutions/
 - https://in.linkedin.com/company/wekanenterprisesolutions/
+
+## Wekan France
+
+xet7 does not know, what is this company? It is not related to WeKan kanban.
+
+- https://www.linkedin.com/company/wekan-france/

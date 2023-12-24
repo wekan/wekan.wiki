@@ -52,7 +52,7 @@ Jason
 
 ## Fake companies trying to register xet7 domains
 
-### From Hunjun Zhang, hunjun_zhang at 163 dot com, of WeiRong Holdings Ltd
+### 2023-12-22 From Hunjun Zhang, hunjun_zhang at 163 dot com, of WeiRong Holdings Ltd
 
 To whom it concerns,
 
@@ -62,7 +62,7 @@ Best Regards
 
 Hunjun Zhang
 
-### From tldschina.com
+### 2023-12-20 From tldschina.com
 
 Dear Manager,
 

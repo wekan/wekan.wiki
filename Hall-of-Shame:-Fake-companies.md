@@ -14,7 +14,7 @@ Problem is, fake companies try to register WeKan these domains, or other domains
 
 - wekan
   - wekan io, virus page
-  - wekan cn, fake spam company "WeiRong Holdings Ltd" trying to register
+  - wekan cn, fake spam company "WeiRong Holdings Ltd" and "Yongchen Holdings Ltd" trying to register
 - xet7
   - xet7 cn, fake spam company "WeiRong Holdings Ltd" trying to register
 
@@ -25,6 +25,20 @@ Usually those fake companies setup virus webpages, or other fake webpages.
 SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1232167123?mt=8) and [Google Play Store](https://play.google.com/store/apps/details?id=com.siliconmotion.teamwork) . xet7 has notified them to remove it.
 
 ## Fake companies trying to register WeKan domains
+
+### 2023-12-27 From chinaregistrar.org.cn
+
+Dear Manager,
+
+(If you are not the person who in charge of this, please forward this to your CEO, because this is urgent. Thanks!)This is a formal email.We are the domain registration and solution center in China.
+
+On December 23, 2023, we received an application from Yongchen Holdings Ltd requested “wekan” as their internet keyword and China (CN) domain names( wekan.cn/ wekan.com.cn/ wekan.net.cn/ wekan.org.cn).
+
+After checking it, we find this name conflict with your company name or trademark.In order to deal with this matter better, we send email to you and confirm whether this company is your distributor or business partner in China?
+
+Best Regards
+
+Jason
 
 ### 2023-05-22 From Zhihai Ning, zhihaining at 163 dot com, of WeiRong Holdings Ltd
 

@@ -26,7 +26,7 @@ SMI TEAMWORK at [iOS App Store](https://itunes.apple.com/de/app/smi-teamwork/id1
 
 ## Fake companies trying to register WeKan domains
 
-### 2023-12-27 From chinaregistrar.org.cn
+### 2023-12-27 From chinaregistrar.org.cn , about "Yongchen Holdings Ltd"
 
 Dear Manager,
 
@@ -50,7 +50,7 @@ Kind regards
 
 Zhihai Ning
 
-### 2023-12-18 From chinaregistrar.org.cn
+### 2023-12-18 From chinaregistrar.org.cn , about "WeiRong Holdings Ltd"
 
 Dear Manager,
 
@@ -76,7 +76,7 @@ Best Regards
 
 Hunjun Zhang
 
-### 2023-12-20 From tldschina.com
+### 2023-12-20 From tldschina.com , about "WeiRong Holdings Ltd"
 
 Dear Manager,
 

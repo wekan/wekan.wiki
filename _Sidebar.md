@@ -101,6 +101,7 @@
 * [Nextcloud](Nextcloud)
 * [CAS](CAS) Please test
 * [SAML](SAML) Please test
+* [Zitadel](Zitadel)
 
 # <a name="Logs"></a>Metrics, Logs, Stats
 

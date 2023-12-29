@@ -29,7 +29,7 @@ https://github.com/wekan/wekan/blob/main/docker-compose.yml
       - OAUTH2_ENABLED=true
       - OAUTH2_CLIENT_ID=xxxxxxxx
       - OAUTH2_SECRET=xxxxxxxx
-      - OAUTH2_SERVER_URL=https://auth.nettailor.net
+      - OAUTH2_SERVER_URL=https://auth.yourserver.com
       - OAUTH2_AUTH_ENDPOINT=/oauth/v2/authorize
       - OAUTH2_USERINFO_ENDPOINT=/oidc/v1/userinfo
       - OAUTH2_TOKEN_ENDPOINT=/oauth/v2/token

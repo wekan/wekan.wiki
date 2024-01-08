@@ -2,7 +2,29 @@ Also see: [Windows](Windows)
 
 [Other CPU/OS On-Premise WeKan install](https://github.com/wekan/wekan/wiki/Raspberry-Pi)
 
-## a) Wekan Windows 64bit version On-Premise
+## Newest Docker WeKan Offline
+
+This works now.
+
+At Internet connected computer, download:
+
+1. Docker for Windows
+2. docker-compose.yml from https://github.com/wekan/wekan
+3. `docker-compose up -d` at Internet connected computer
+4. Save wekan-app and wekan-db containers to files https://docs.docker.com/engine/reference/commandline/save/
+
+At Offline Windows computer:
+
+1. Install Docker for Windows
+2. Load `wekan-app` container from file https://docs.docker.com/engine/reference/commandline/load/
+3. Check what is ID of `wekan-app` container with `docker images`
+4. Change at `docker-compose.yml` wekan-app contaier `image:gc....` to `image:ID` where ID from step 3 above
+5. Do steps 2-4 also for `wekan-db` container
+6. `docker-compose up -d`
+
+## Wekan Windows 64bit version On-Premise
+
+This does not work yet.
 
 Right click and download files 1-4:
 

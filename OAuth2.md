@@ -41,6 +41,7 @@ The redirect URL is described in the wekan wiki: https://wekan.example.com/_oaut
 
 ## Rocket.Chat providing OAuth2 login to Wekan
 
+- [RocketChat Skip Install Registration Wizard Fix](https://github.com/RocketChat/Rocket.Chat/issues/31163#issuecomment-1848364117)
 - [RocketChat Webhook workaround](https://github.com/wekan/univention/issues/15)
 
 Also, if you have Rocket.Chat using LDAP/SAML/Google/etc for logging into Rocket.Chat, then same users can login to Wekan when Rocket.Chat is providing OAuth2 login to Wekan.

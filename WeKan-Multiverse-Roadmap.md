@@ -257,7 +257,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
   - Redbean amd64 binary works at Win/Mac/Linux/BSD/BIOS without any modifications, because it is based on Cosmopolitan https://github.com/jart/cosmopolitan
   - Uses HTMX https://htmx.org at UI
   - Saves to SQLite database
-- Petclinic fork, using Blink runs at s390x https://github.com/wekan/wekan/wiki/s390x#petclinic-s390x
+- Petclinic fork, using Blink to run at s390x https://github.com/wekan/wekan/wiki/s390x#petclinic-s390x
 
 ### FreePascal
 

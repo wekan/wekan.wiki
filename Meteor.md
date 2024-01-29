@@ -1,6 +1,7 @@
 ## Upgrading Meteor
 
-- Disclaimer: These are opinions about upgrading, from xet7, maintainer of WeKan https://wekan.github.io
+- Disclaimer:
+  - These are opinions about upgrading, from xet7, maintainer of WeKan https://wekan.github.io
   - Keep using current frontend and backend frameworks, upgrade them when possible. If there is any problems, ask at https://forums.meteor.com
 - Upgrade to newest 2.14 https://guide.meteor.com/2.14-migration . Currently xet7 is using newest 2.14.1-beta.0 https://forums.meteor.com/t/meteor-v2-14-1-beta-0-is-out/61142
 - Prepare for 3.0 https://guide.meteor.com/3.0-migration

@@ -10,5 +10,5 @@
   - https://youtu.be/rFjNNNc_7-E
   - https://github.com/quavedev/eslint-plugin
   - https://github.com/quavedev/meteor-template/pull/8
-- Watch Meteor Dispatches etc Podcast https://www.youtube.com/@meteorjscommunity/playlists
+- Watch Meteor Dispatches etc Podcasts https://www.youtube.com/@meteorjscommunity/playlists
   - Some recent also had info, how to make dependencies compatible with both Meteor 2 and Meteor 3

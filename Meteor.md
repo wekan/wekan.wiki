@@ -1,7 +1,7 @@
 ## Upgrading Meteor
 
 - Disclaimer:
-  - These are opinions about upgrading, from xet7, maintainer of WeKan FOSS kanban https://wekan.github.io
+  - These are opinions about upgrading, from xet7, maintainer of WeKan Open Source kanban https://wekan.github.io
   - xet7 thinks, that it is good to keep using current frontend and backend frameworks, upgrade them when possible. If there is any problems, ask at https://forums.meteor.com
   - xet7 thinks, that upgrading to newest Meteor 2 and Meteor 3 is being made more easier all the time, when new dependencies become available, any bugs are fixed, etc. So it is good to make all possible upgrading steps available.
 - Upgrade to newest 2.14 https://guide.meteor.com/2.14-migration . Currently xet7 is using newest 2.14.1-beta.0 in production release of WeKan https://forums.meteor.com/t/meteor-v2-14-1-beta-0-is-out/61142

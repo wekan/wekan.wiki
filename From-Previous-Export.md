@@ -12,3 +12,15 @@ cat board.json | xclip -se c
 3. At input field, right click / Paste as Text.
 
 4. Click Import.
+
+## JSON to SQLite3
+
+```
+sqlite3 wekan.db
+
+.mode json
+
+.load wekan-export-board.json board
+```
+
+To be continued

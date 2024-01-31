@@ -43,6 +43,7 @@
 
 # <a name="Migrating"></a>Migrating
 
+* [From Previous Export, paste big WeKan JSON](https://github.com/wekan/wekan/wiki/From-Previous-Export)
 * [Progress: Import/Export/Sync](Sync)
 * [From CSV/TSV](CSV)
 * [From Trello](Migrating-from-Trello)

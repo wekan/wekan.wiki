@@ -9,6 +9,6 @@ cat board.json | xclip -se c
 ```
 2. At some Chromium-based browser, click right top your username / All Boards / New Board / From Previous Export.
 
-3. at input field, right click / Paste as Text.
+3. At input field, right click / Paste as Text.
 
 4. Click Import.

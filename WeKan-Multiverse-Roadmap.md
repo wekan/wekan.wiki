@@ -200,7 +200,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
 
 ### Redbean
 
-- Currently xet7 actively working with this prototype: https://github.com/wekan/wekanbean
+- Currently xet7 actively working with this prototype: https://github.com/wekan/wekanstudio
 - https://redbean.dev
 - Minimal kanban board drag drop example
   - Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/fullmoon

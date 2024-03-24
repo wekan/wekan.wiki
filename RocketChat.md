@@ -2,7 +2,12 @@
 
 ### RocketChat Skip Install Registration Wizard Fix
 
+Q:
+
 - [RocketChat Skip Install Registration Wizard Fix](https://github.com/RocketChat/Rocket.Chat/issues/31163#issuecomment-1848364117)
+
+
+A:
 
 For someone using snap, it means creating a file `/var/snap/rocketchat-server/common/override-setup-wizard.env ` (the name of the file itself could be anything as long as it has an .env extension) and setting its content to `OVERWRITE_SETTING_Show_Setup_Wizard=completed`
  
@@ -12,4 +17,9 @@ If it does not work yet, then reboot.
 
 ### Workspace version unsupported
 
+Q:
+
 - [Workspace version unsupported, Self-Host Community Server](https://forums.rocket.chat/t/workspace-version-unsupported-self-host-community-server/19698)
+
+A:
+

@@ -1,4 +1,4 @@
-## Self-Host Community Server
+## Self-Hosted Community Server
 
 ### RocketChat Skip Install Registration Wizard Fix
 

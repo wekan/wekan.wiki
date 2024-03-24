@@ -23,3 +23,13 @@ Q:
 
 A:
 
+1) Change to newest Snap Stable channel, list at https://snapcraft.io/rocketchat-server dropdown menu
+
+```
+sudo snap refresh rocketchat-server --channel=6.x/stable --amend
+```
+
+2) Register your Self-Managed instance here, so login and mobile app start to work after that:
+
+- https://cloud.rocket.chat/home
+- https://chat.yourcompany.com/admin/subscription

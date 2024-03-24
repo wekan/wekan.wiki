@@ -1,6 +1,6 @@
-# RocketChat Self-Host Community Server
+## Self-Host Community Server
 
-## RocketChat Skip Install Registration Wizard Fix
+### RocketChat Skip Install Registration Wizard Fix
 
 - [RocketChat Skip Install Registration Wizard Fix](https://github.com/RocketChat/Rocket.Chat/issues/31163#issuecomment-1848364117)
 
@@ -10,6 +10,6 @@ Then, restarting the server by `systemctl restart snap.rocketchat-server.rocketc
 
 If it does not work yet, then reboot.
 
-## Workspace version unsupported
+### Workspace version unsupported
 
 - [Workspace version unsupported, Self-Host Community Server](https://forums.rocket.chat/t/workspace-version-unsupported-self-host-community-server/19698)

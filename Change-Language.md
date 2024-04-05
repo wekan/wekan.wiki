@@ -16,14 +16,14 @@ Set script as executeable:
 ```
 chmod +x language.sh
 ```
-Running script:
+Running script, when 5 new users of total 20 users did not have language set correctly yet:
 ```
 $ ./language.sh 
 {
   acknowledged: true,
   insertedId: null,
   matchedCount: 20,
-  modifiedCount: 0,
+  modifiedCount: 5,
   upsertedCount: 0
 }
 ```

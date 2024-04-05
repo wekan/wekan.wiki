@@ -27,3 +27,6 @@ $ ./language.sh
   upsertedCount: 0
 }
 ```
+## Language browser settings
+
+https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518

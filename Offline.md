@@ -4,7 +4,7 @@ Also see: [Windows](Windows)
 
 ## Wekan Windows 64bit version On-Premise
 
-This does not work yet.
+This is without container (without Docker or Snap).
 
 Right click and download files 1-4:
 

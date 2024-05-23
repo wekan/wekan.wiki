@@ -85,3 +85,13 @@ At other web projects for work, xet7 has coded with PHP Drupal, PHP WordPress, P
 When making TSC website https://secretchronicles.org , website was originally made with Ruby based
 static website creator nanoc https://nanoc.app . From text files, it converted settings and markdown files
 to static html. But currently xet7 just directly edits website HTML, and does not use nanoc anymore.
+
+At work as SysAdmin at some company, as the only SysAdmin, xet7 built the whole company infra.
+Email was originally hosted at Linux server, so xet7 moved all email to Google Workplace.
+xet7 managed all websites, user accounts, and helped with various web frameworks like Django.
+xet7 also managed bare metal servers at Hetzner. xet7 did IT support, fixing any computer.
+
+As Cloud Architect, xet7 moved web services from On-Premise to AWS,  and did SLA support
+when managing autoscaling for high traffic gaming websites.
+For managing servers, xet7 used Puppet, SaltStack and Ansible, that would automatically install
+all required software to servers.

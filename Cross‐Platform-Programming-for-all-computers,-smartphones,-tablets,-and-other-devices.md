@@ -53,7 +53,8 @@ Scala MM Multimedia TV-style graphics like flying text and images and scrolling 
 and some effect parts copies from movies like Terminator.
 
 At 1999, as part of diploma work for BBA, xet7 started building quality control system for local
-rehabilitation center.
-
+rehabilitation center. At rehabilitation center, they were using paper and calculator
+to do all calculations, and had some paper feedback forms for customer feedback,
+rehabilitation groups feedback, fitness tests with calculations about results, etc.
 xet7 first started coding it with Excel 97 at WinXP, but because coding
 with spreadsheet cells and many sheets co

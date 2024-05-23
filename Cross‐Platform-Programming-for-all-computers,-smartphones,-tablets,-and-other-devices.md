@@ -1,0 +1,48 @@
+## About the author of this book
+
+Lauri Ojansivu (nickname: [xet7](https://github.com/xet7)) is the maintainer
+of WeKan Open Source kanban https://wekan.github.io , source code at
+https://github.com/wekan/wekan . Since December 2016,
+xet7 has [added and removed about 4 million lines to WeKan](https://github.com/wekan/wekan/blob/main/releases/count-lines-of-code-per-committer.sh).  WeKan is used at [most countries of the world](https://snapcraft.io/wekan)
+and [translated to 70+ languages](https://app.transifex.com/wekan/wekan).
+There is [video interview about WeKan](https://www.youtube.com/watch?v=ke-mbnZM3zE&t=1342s)
+and also [video interview about about WeKan Security](https://www.youtube.com/watch?v=zic-h8jG6F8).
+At 2024-05-23, xet7 is [4th at most active Github Committers at Finland](https://committers.top/finland).
+WeKan is [full-featured kanban software](https://github.com/wekan/wekan/wiki/Deep-Dive-Into-WeKan).
+WeKan Multiverse is upcoming version of WeKan, with [many prototypes](https://github.com/wekan/wekan/wiki/WeKan-Multiverse-Roadmap),
+where newest prototype in active development is [WeKan Studio](https://github.com/wekan/wekanstudio).
+All of WeKan for all platforms is FOSS and online at https://github.com/wekan/wekan . There is nothing propietary.
+
+xet7 is Cross-Platform FOSS developer. He [contributes to many FOSS projects with code as pull requests,
+and translating software to Finnish](https://xet7.org).
+
+xet7 is also currently teacher at local nerd club at Finland, Cloud Architect and SysAdmin.
+xet7 provides Commercial Support for WeKan https://wekan.team .
+
+xet7 is also maintainer of TSC (The Secret Chronicles of Dr.M) platform game https://secretchonicles.org .
+There xet7 did website, translated TSC website from English to Finnish,
+contributed to game with small amounts of code, and built install packages for Windows and many Linux distros.
+Most of the actual C++ coding of the game was made by others at TSC team.
+
+## Computer history of xet7
+
+At 1989, at primary school 7th grade, at school was CP/M computers,
+learning about turtle graphics programming.
+
+At that same year 1989 xet7 got first computer, Amiga 500.
+Because someone at school asked about what to do with some Amiga Shell command,
+xet7 started to read Finnish manuals that did come with that Amiga 500 computer.
+xet7 ordered Blitz Basic 2, that came by postal mail to local bank,
+it had A4 sized big thick manual, and many floppy disks for Amiga.
+Using Amiga 500, at 1995 xet7 coded notegame, that is now Open Source
+at https://github.com/xet7/notegame .
+
+At 1991-1994, xet7 was SysOp of 2-phoneline modem BBS running BBBS software at OS/2 at high school,
+running at 486 computer. At home, xet7 used Amiga 500 and modem with NComm software to dial to
+school BBS. At that time came also to school Win3.1, using Trumpet Winsock and Netscape to browse Internet.
+
+At 1996, xet7 started to studying for BBA. At school was NT4 computers and high speed Internet.
+At school, xet7 made some game with Delphi, Simpsons characters and sounds.
+xet7 bought Amiga 1200 and some software, like [Scala MM Multimedia](https://en.wikipedia.org/wiki/Scala_(company)),
+that was used for TV style graphics. For presentation xet7 made VHS tape recording, where xet7 used
+Scala MM Multimedia TV-style graphics like flying text and images...

@@ -1,6 +1,6 @@
-## About the author of this book
+## About the author of this book, xet7
 
-Lauri Ojansivu (nickname: [xet7](https://github.com/xet7)) is the maintainer
+[xet7](https://github.com/xet7) (Lauri Ojansivu) is the maintainer
 of WeKan Open Source kanban https://wekan.github.io , source code at
 https://github.com/wekan/wekan . Since December 2016,
 xet7 has [added and removed about 4 million lines to WeKan](https://github.com/wekan/wekan/blob/main/releases/count-lines-of-code-per-committer.sh).  WeKan is used at [most countries of the world](https://snapcraft.io/wekan)

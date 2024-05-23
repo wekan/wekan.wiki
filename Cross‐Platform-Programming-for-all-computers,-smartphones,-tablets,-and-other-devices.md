@@ -72,3 +72,7 @@ looking at how syntax currently is.
 
 For web programming, xet7 did use some project using Zope https://en.wikipedia.org/wiki/Zope ,
 that is Python based programming.
+
+At another web project, xet7 used PHP and MySQL to create library website, where it was possible
+to search for books. Searching was also possible by click one character at a time to narrow down selection of books,
+like selecting a, ab, aba etc by clicking, and then listing those books.

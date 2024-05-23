@@ -52,3 +52,8 @@ that was used for TV style graphics. For presentation at school, xet7 made VHS t
 Scala MM Multimedia TV-style graphics like flying text and images and scrolling text end credits,
 and some effect parts copies from movies like Terminator.
 
+At 1999, as part of diploma work for BBA, xet7 started building quality control system for local
+rehabilitation center.
+
+xet7 first started coding it with Excel 97 at WinXP, but because coding
+with spreadsheet cells and many sheets co

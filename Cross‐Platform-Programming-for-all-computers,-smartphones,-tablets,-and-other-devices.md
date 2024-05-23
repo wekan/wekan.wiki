@@ -66,4 +66,6 @@ MS Access 97. xet7 did use a lot of examples from book "Access 97 Developers Han
 that included CD-ROM with some GUI examples, coding with VBA and SQL.
 Access 97 has visual designer, where it is possible to select and add buttons, input fields,
 images, etc to forms, and have automatically calculating fields with VBA.
-There was forms for inputt 
+It was possible to use SQL GUI designer to select database fields, and make SQL queries on top of
+previously saved SQL queries. VBA code is very understandable, and can be writen without
+looking at how syntax currently is.

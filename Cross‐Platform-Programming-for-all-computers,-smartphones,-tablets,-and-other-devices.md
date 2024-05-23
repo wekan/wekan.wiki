@@ -103,3 +103,5 @@ like computers, smartphones and tablets.  Many of those are very expensive, and 
 landfill, when some software is not updated anymore for that device, like Android or iOS
 device. While it is considered normal to get rid of device, that is broken, not having
 newest updated software is the worst reason to get rid of the device.
+
+General purpose computer, like desktop or laptop PC, is a forever device.

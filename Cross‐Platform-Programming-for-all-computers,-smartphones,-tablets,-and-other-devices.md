@@ -79,3 +79,9 @@ like selecting a, ab, aba etc by clicking, and then listing those books.
 
 For game programming, xet7 3D GameStudio https://en.wikipedia.org/wiki/3D_GameStudio to create museum
 game for Windows.
+
+At other web projects for work, xet7 has coded with PHP Drupal, PHP WordPress, Python Django, Go, etc.
+
+When making TSC website https://secretchronicles.org , website was originally made with Ruby based
+static website creator nanoc https://nanoc.app . From text files, it converted settings and markdown files
+to static html. But currently xet7 just directly edits website HTML, and does not use nanoc anymore.

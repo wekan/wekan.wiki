@@ -56,5 +56,14 @@ At 1999, as part of diploma work for BBA, xet7 started building quality control 
 rehabilitation center. At rehabilitation center, they were using paper and calculator
 to do all calculations, and had some paper feedback forms for customer feedback,
 rehabilitation groups feedback, fitness tests with calculations about results, etc.
-xet7 first started coding it with Excel 97 at WinXP, but because coding
-with spreadsheet cells and many sheets co
+For paper forms, xet7 did make Word 97 documents of all of them, having logo
+at top corner, and where to write answers to those forms, so those forms were printed,
+customers wrote answers, someone did write those forms to app, and did print results
+of calculations, comparison between groups, etc, that Access 97 app calculated automatically.
+xet7 first started coding it with MS Excel 97 at WinXP, but because coding
+with spreadsheet cells and many sheets did get so complicated, xet7 changed to use
+MS Access 97. xet7 did use a lot of examples from book "Access 97 Developers Handbook"
+that included CD-ROM with some GUI examples, coding with VBA and SQL.
+Access 97 has visual designer, where it is possible to select and add buttons, input fields,
+images, etc to forms, and have automatically calculating fields with VBA.
+There was forms for inputt 

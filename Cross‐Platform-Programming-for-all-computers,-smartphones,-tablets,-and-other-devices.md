@@ -69,3 +69,6 @@ images, etc to forms, and have automatically calculating fields with VBA.
 It was possible to use SQL GUI designer to select database fields, and make SQL queries on top of
 previously saved SQL queries. VBA code is very understandable, and can be writen without
 looking at how syntax currently is.
+
+For web programming, xet7 did use some project using Zope https://en.wikipedia.org/wiki/Zope ,
+that is Python based programming.

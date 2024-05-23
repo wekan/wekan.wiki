@@ -76,3 +76,6 @@ that is Python based programming.
 At another web project, xet7 used PHP and MySQL to create library website, where it was possible
 to search for books. Searching was also possible by click one character at a time to narrow down selection of books,
 like selecting a, ab, aba etc by clicking, and then listing those books.
+
+For game programming, xet7 3D GameStudio https://en.wikipedia.org/wiki/3D_GameStudio to create museum
+game for Windows.

@@ -32,6 +32,7 @@ learning about turtle graphics programming.
 At that same year 1989 xet7 got first computer, Amiga 500.
 Because someone at school asked about what to do with some Amiga Shell command,
 xet7 started to read Finnish manuals that did come with that Amiga 500 computer.
+Already then, xet7 was helping everyone about how to use computers.
 xet7 ordered Blitz Basic 2, that came by postal mail to local bank,
 it had A4 sized big thick manual, and many floppy disks for Amiga.
 Using Amiga 500, at 1995 xet7 coded notegame, that is now Open Source
@@ -40,10 +41,14 @@ at https://github.com/xet7/notegame .
 At 1991-1994, xet7 was SysOp of 2-phoneline modem BBS running BBBS software at OS/2 at high school,
 running at 486 computer. At home, xet7 used Amiga 500 and modem with NComm software to dial to
 school BBS. At that time came also to school Win3.1, using Trumpet Winsock and Netscape to browse Internet.
+At high school 2th grade at 1992, xet7 got stipend as one of the top students at school.
+Computer teacher and others usually said, that if I don't know something about computers,
+nobody else knows.
 
 At 1996, xet7 started to studying for BBA. At school was NT4 computers and high speed Internet.
 At school, xet7 made some game with Delphi, Simpsons characters and sounds.
 xet7 bought Amiga 1200 and some software, like [Scala MM Multimedia](https://en.wikipedia.org/wiki/Scala_(company)),
-that was used for TV style graphics. For presentation xet7 made VHS tape recording, where xet7 used
+that was used for TV style graphics. For presentation at school, xet7 made VHS tape recording, where xet7 used
 Scala MM Multimedia TV-style graphics like flying text and images and scrolling text end credits,
-and some effect parts of some movies like Terminator.
+and some effect parts copies from movies like Terminator.
+

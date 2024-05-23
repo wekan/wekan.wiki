@@ -45,4 +45,5 @@ At 1996, xet7 started to studying for BBA. At school was NT4 computers and high 
 At school, xet7 made some game with Delphi, Simpsons characters and sounds.
 xet7 bought Amiga 1200 and some software, like [Scala MM Multimedia](https://en.wikipedia.org/wiki/Scala_(company)),
 that was used for TV style graphics. For presentation xet7 made VHS tape recording, where xet7 used
-Scala MM Multimedia TV-style graphics like flying text and images...
+Scala MM Multimedia TV-style graphics like flying text and images and scrolling text end credits,
+and some effect parts of some movies like Terminator.

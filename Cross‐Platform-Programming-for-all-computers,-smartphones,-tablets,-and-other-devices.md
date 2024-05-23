@@ -96,3 +96,10 @@ all required software to servers.
 
 At other web projects for work, xet7 has coded with PHP Drupal, PHP WordPress, Python Django, Go, etc.
 
+## Foreword
+
+We are living in a world, where there is all the time announced new devices available to buy,
+like computers, smartphones and tablets.  Many of those are very expensive, and end up as
+landfill, when some software is not updated anymore for that device, like Android or iOS
+device. While it is considered normal to get rid of device, that is broken, not having
+newest updated software is the worst reason to get rid of the device.

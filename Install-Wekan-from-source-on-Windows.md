@@ -1,8 +1,8 @@
-## Newest Windows info here
+# Newest Windows info here
 
 https://github.com/wekan/wekan/wiki/Offline
 
-# OLD INFO BELOW, DOES NOT WORK
+## OLD INFO BELOW, DOES NOT WORK
 
 Also see: [Excel and VBA](Excel-and-VBA)
 

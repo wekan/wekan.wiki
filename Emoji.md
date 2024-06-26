@@ -70,6 +70,10 @@ Save and Exit with Ctrl-o Enter Ctrl-x Enter
 ### 2. Create fork of `https://github.com/wekan/wekan` at GitHub web page
 
 ```
+mkdir repos
+
+cd repos
+
 git clone git@github.com:YourGithubUsername/wekan.git
 
 cd wekan

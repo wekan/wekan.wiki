@@ -22,6 +22,8 @@ For example, how to get some [mermaid plugin](https://www.npmjs.com/search?q=mar
 
 Using newest Ubuntu amd64:
 
+# Meteor 2
+
 ### 1. Install git and configure it
 ```
 sudo apt -y install git
@@ -52,10 +54,21 @@ And press Enter about 3 times, until you have private key at `~/.ssh/id_rsa` and
 
 Add public key `.pub` to your github account web interface.
 
+Add path to Meteor:
+```
+nano .bashrc
+```
+There at bottom add:
+```
+export PATH=~/.meteor:$PATH
+```
+Save and Exit with Ctrl-o Enter Ctrl-x Enter
+
 ### 2. Create fork of `https://github.com/wekan/wekan` at GitHub web page
 
 ```
 git clone git@github.com:YourGithubUsername/wekan.git
+
 cd wekan
 ./rebuild-wekan.sh
 ```
@@ -99,5 +112,41 @@ git commit -m "Added plugin markdown-it-something."
 git push
 ```
 And then at your GitHub for `https://github.com/YOUR-GITHUB-USERNAME/wekan` click `Create pull request`.
+
+# Meteor 3
+
+At 2024-06-26, it looks like from https://nodejs.org/en that Node.js LTS version is 20.15.0 , so change to it:
+```
+sudo n 20.15.0
+
+sudo npm -g install npm
+```
+Check what branches there are:
+```
+cd repos/wekan
+
+git branch -a
+```
+Change to Meteor 3 branch:
+```
+git checkout feature-meteor3
+```
+Build wekan:
+```
+./rebuild-wekan.sh
+
+2
+```
+If there are errors, try to fix them.
+
+Or try to run wekan:
+```
+./rebuild-wekan.sh
+
+3
+```
+
+
+
 
 

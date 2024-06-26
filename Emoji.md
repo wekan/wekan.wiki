@@ -132,7 +132,7 @@ cd
 rm -rf .meteor
 ```
 Check how to install newest Meteor from Meteor 3 PR at https://github.com/meteor/meteor/pull/13163 , for example:
-``
+```
 npx meteor@rc
 ```
 Check what branches there are:

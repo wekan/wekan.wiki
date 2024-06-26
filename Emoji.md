@@ -165,6 +165,20 @@ Updating npm packages:
 ```
 npm update
 ```
+Checking for vulnerable packages:
+```
+npm audit
+```
+Fixing vulnerable npm packages by updating to newer packages:
+```
+npm audit fix
+```
+If that did not help, use force:
+```
+npm audit fix --force
+```
+If that did not help, read links from that `npm audit` command did show, remove deprecated dependencies, update to other maintained dependencies.
+
 Updating to next Meteor release:
 ```
 meteor update

@@ -44,8 +44,16 @@ Host github.com
 ```
 Save and Exit with Ctrl-o Enter Ctrl-x Enter
 
+If you do not have ssh key, create it:
+```
+ssh-keygen
+```
+And press Enter about 3 times, until you have private key at `~/.ssh/id_rsa` and public key at `~/.ssh/id_rsa.pub`
 
-### 2. Create fork of `https://github.com/wekan/wekan`
+Add public key `.pub` to your github account web interface.
+
+### 2. Create fork of `https://github.com/wekan/wekan` at GitHub web page
+
 ```
 git clone git@github.com:YourGithubUsername/wekan.git
 cd wekan

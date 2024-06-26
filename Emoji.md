@@ -93,7 +93,9 @@ Test does that new plugin syntax work, for example in card title, card descripti
 If normal markdown, emoji, and your new added plugin syntax all work, commit your changes:
 ```
 git add --all
+
 git commit -m "Added plugin markdown-it-something."
+
 git push
 ```
 And then at your GitHub for `https://github.com/YOUR-GITHUB-USERNAME/wekan` click `Create pull request`.

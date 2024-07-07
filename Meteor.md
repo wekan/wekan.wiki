@@ -24,3 +24,8 @@
   - Info how Async/Await works, from Storyteller: https://github.com/wekan/wekan/wiki/AsyncAwait
 - Forums posts about migrating: https://forums.meteor.com
 - ( Older version upgrade to newest 2.14 https://guide.meteor.com/2.14-migration )
+
+## Building WeKan
+
+- https://github.com/wekan/wekan/wiki/Emoji
+- Docs: https://github.com/wekan/wekan/tree/main/docs

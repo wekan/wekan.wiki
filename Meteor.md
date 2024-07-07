@@ -1,4 +1,4 @@
-## Videos about upgrading Meteor
+## Videos about upgrading to Meteor 3
 
 - From Storyteller, xet7 etc: https://www.youtube.com/@storytellercz/streams
 - Watch Meteor Dispatches etc Podcasts https://www.youtube.com/@meteorjscommunity/playlists
@@ -8,7 +8,7 @@
   - https://github.com/quavedev/eslint-plugin
   - https://github.com/quavedev/meteor-template/pull/8
 
-## Upgrading Meteor
+## Upgrading to Meteor:
 
 - Meteor 3 migration guide: https://v3-migration-docs.meteor.com ( maybe also https://guide.meteor.com/3.0-migration or https://guide.meteor.com/prepare-meteor-3.0 )
 - Look at progress of migrated packages https://forums.meteor.com/t/looking-for-help-migrating-packages-to-meteor-3-0/60985

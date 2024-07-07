@@ -1,12 +1,11 @@
 ## Videos about upgrading to Meteor 3
 
 - Storyteller
-  - Upcoming listed https://www.youtube.com/@storytellercz/streams
-  - 
+  - Upcoming and past: https://www.youtube.com/@storytellercz/streams
   - Upcoming 2024-07-08: Upgrading Meteor examples https://www.youtube.com/watch?v=jzWXxOe93t4
   - Upcoming 2024-07-15: WeKan Upgrades https://www.youtube.com/watch?v=Zjb3m9JsAD0
 - Meteor Dispatches Podcast
-  - Upcoming listed: https://www.youtube.com/@meteorjscommunity/streams
+  - Upcoming and past: https://www.youtube.com/@meteorjscommunity/streams
   - Playlists: https://www.youtube.com/@meteorjscommunity/playlists
   - Some recent also had info, how to make dependencies compatible with both Meteor 2 and Meteor 3
   - 16: WeKan interview https://www.youtube.com/watch?v=ke-mbnZM3zE

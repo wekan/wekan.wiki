@@ -14,5 +14,6 @@
 - Look at progress of migrated packages https://forums.meteor.com/t/looking-for-help-migrating-packages-to-meteor-3-0/60985
 - Migrate Async
   - Helper tool https://forums.meteor.com/t/blaze-async-migration-helper-babel-plugin-tracker-async-enhance-for-the-client-side-released/60842
+  - Info how Async/Await works, from Storyteller: https://github.com/wekan/wekan/wiki/AsyncAwait
 - Forums posts about migrating: https://forums.meteor.com
 - ( Older version upgrade to newest 2.14 https://guide.meteor.com/2.14-migration )

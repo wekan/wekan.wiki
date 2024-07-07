@@ -1,7 +1,7 @@
 ## Videos about upgrading to Meteor 3
 
 - From Storyteller, xet7 etc: https://www.youtube.com/@storytellercz/streams
-- Watch Meteor Dispatches etc Podcasts https://www.youtube.com/@meteorjscommunity/playlists
+- Watch Meteor Dispatches etc Podcasts https://www.youtube.com/@meteorjscommunity/streams
   - Some recent also had info, how to make dependencies compatible with both Meteor 2 and Meteor 3
 - Add Eslint 3 and fix anything found
   - https://www.youtube.com/watch?v=rFjNNNc_7-E

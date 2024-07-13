@@ -33,6 +33,15 @@ From Meteor Discord chat from someone:
 >
 > https://knip.dev
 
+## Lint
+
+From Meteor Discord chat from someone:
+
+> We started using https://biomejs.dev to replace eslint and prettier on Galaxy 2, and it's been amazing. It's speedy, easy to configure, and has fewer packages to care about.
+>
+> Just sharing it here in case someone has never heard about it before
+
+
 ## Building WeKan
 
 - https://github.com/wekan/wekan/wiki/Emoji

@@ -2,7 +2,7 @@
 
 - Storyteller
   - Upcoming and past: https://www.youtube.com/@storytellercz/streams
-  - Upcoming 2024-07-08: Upgrading Meteor examples https://www.youtube.com/watch?v=jzWXxOe93t4
+  - 2024-07-08: Upgrading Meteor examples https://www.youtube.com/watch?v=jzWXxOe93t4
   - Upcoming 2024-07-15: WeKan Upgrades https://www.youtube.com/watch?v=Zjb3m9JsAD0
 - Meteor Dispatches Podcast
   - Upcoming and past: https://www.youtube.com/@meteorjscommunity/streams

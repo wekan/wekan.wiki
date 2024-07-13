@@ -1,17 +1,17 @@
 ## Videos about upgrading to Meteor 3
 
 - Storyteller
-  - Upcoming and past: https://www.youtube.com/@storytellercz/streams
+  - Upcoming 2024-07-15: WeKan Upgrades https://www.youtube.com/watch?v=Zjb3m9JsAD0
   - 2024-07-10: Storyteller at React Wroclaw Meetup, talking about Meteor.js and React: https://www.youtube.com/watch?v=4dnM6bXZCz4
   - 2024-07-08: Upgrading Meteor examples https://www.youtube.com/watch?v=jzWXxOe93t4
-  - Upcoming 2024-07-15: WeKan Upgrades https://www.youtube.com/watch?v=Zjb3m9JsAD0
+  - Upcoming and past: https://www.youtube.com/@storytellercz/streams
 - Meteor Dispatches Podcast
   - 46: 2024-07-12: Packages you need in every app https://www.youtube.com/watch?v=S2YkZfKN0DI
+  - 25: 2024-02-09: WeKan Security https://www.youtube.com/watch?v=zic-h8jG6F8
+  - 16: 2023-12-08: WeKan interview https://www.youtube.com/watch?v=ke-mbnZM3zE
   - Upcoming and past: https://www.youtube.com/@meteorjscommunity/streams
   - Playlists: https://www.youtube.com/@meteorjscommunity/playlists
   - Some recent also had info, how to make dependencies compatible with both Meteor 2 and Meteor 3
-  - 16: WeKan interview https://www.youtube.com/watch?v=ke-mbnZM3zE
-  - 25: WeKan Security https://www.youtube.com/watch?v=zic-h8jG6F8
 - Add Eslint 3 and fix anything found
   - https://www.youtube.com/watch?v=rFjNNNc_7-E
   - https://github.com/quavedev/eslint-plugin

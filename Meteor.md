@@ -29,3 +29,13 @@
 
 - https://github.com/wekan/wekan/wiki/Emoji
 - Docs: https://github.com/wekan/wekan/tree/main/docs
+
+## Similar technology
+
+- https://en.wikipedia.org/wiki/JavaScript_engine
+- https://en.wikipedia.org/wiki/Single-page_application
+- https://en.wikipedia.org/wiki/Web_framework
+- https://en.wikipedia.org/wiki/Progressive_web_app
+- https://en.wikipedia.org/wiki/Meteor_(web_framework)
+- https://en.wikipedia.org/wiki/Web_2.0
+- https://en.wikipedia.org/wiki/Next.js

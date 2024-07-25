@@ -1,4 +1,6 @@
-Related SAML code, not in WeKan yet: https://forums.meteor.com/t/what-are-you-working-on/59187
+Related SAML code, not in WeKan yet: 
+- https://forums.meteor.com/t/meteor-and-saml/61561
+- https://forums.meteor.com/t/what-are-you-working-on/59187
 
 [SAML Issue](https://github.com/wekan/wekan/issues/708)
 

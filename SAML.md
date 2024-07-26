@@ -3,6 +3,10 @@ Related Meteor SAML code, not in WeKan yet:
 - New: https://forums.meteor.com/t/meteor-and-saml/61561
 - Old link: https://forums.meteor.com/t/what-are-you-working-on/59187
 
+Sandstorm has SAML login, and old WeKan that will be updated someday:
+
+- https://github.com/wekan/wekan/wiki/Sandstorm
+
 How SAML works:
 
 - https://www.sheshbabu.com/posts/visual-explanation-of-saml-authentication/

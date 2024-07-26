@@ -9,6 +9,8 @@ Sandstorm has SAML login, and old WeKan that will be updated someday:
 
 How SAML works:
 
+- https://ssoready.com/blog/engineering/a-gentle-intro-to-saml/
+- https://news.ycombinator.com/item?id=41036982
 - https://www.sheshbabu.com/posts/visual-explanation-of-saml-authentication/
 - https://news.ycombinator.com/item?id=41057814
 

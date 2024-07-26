@@ -1,6 +1,17 @@
-Related SAML code, not in WeKan yet: 
-- https://forums.meteor.com/t/meteor-and-saml/61561
-- https://forums.meteor.com/t/what-are-you-working-on/59187
+Related Meteor SAML code, not in WeKan yet: 
+
+- New: https://forums.meteor.com/t/meteor-and-saml/61561
+- Old link: https://forums.meteor.com/t/what-are-you-working-on/59187
+
+How SAML works:
+
+- https://www.sheshbabu.com/posts/visual-explanation-of-saml-authentication/
+- https://news.ycombinator.com/item?id=41057814
+
+Ruby on Rails OmniAuth, that has Shibboleth and SAML:
+
+- https://github.com/omniauth/omniauth/wiki/List-of-Strategies
+- https://github.com/omniauth/omniauth
 
 [SAML Issue](https://github.com/wekan/wekan/issues/708)
 

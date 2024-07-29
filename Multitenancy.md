@@ -9,3 +9,4 @@ https://github.com/Meteor-Community-Packages/meteor-partitioner
 Related:
 
 - https://www.enterpriseready.io
+- https://github.com/clinical-meteor/hipaa-audit-log

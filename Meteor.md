@@ -6,11 +6,13 @@
   - Upcoming and past: https://www.youtube.com/@storytellercz/streams
 - React.js
   - WeKan uses Blaze and Jade, not React.
-  - https://thenewstack.io/after-a-decade-of-react-is-frontend-a-post-react-world-now/
-  - https://thenewstack.io/pivoting-from-react-to-native-dom-apis-a-real-world-example/
-  - https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/
-  - https://devclass.com/2024/07/22/react-community-splitting-into-full-stack-and-client-only-camps-suggests-survey/
-  - https://news.ycombinator.com/item?id=41068685
+  - 2024-08-02:
+    - https://www.youtube.com/watch?v=NnT7AbVMnj4
+    - https://thenewstack.io/after-a-decade-of-react-is-frontend-a-post-react-world-now/
+    - https://thenewstack.io/pivoting-from-react-to-native-dom-apis-a-real-world-example/
+    - https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/
+    - https://devclass.com/2024/07/22/react-community-splitting-into-full-stack-and-client-only-camps-suggests-survey/
+    - https://news.ycombinator.com/item?id=41068685
   - 2024-07-10: Storyteller at React Wroclaw Meetup, talking about Meteor.js and React: https://www.youtube.com/watch?v=4dnM6bXZCz4&t=741s
   - How A Small Team of Developers Created React at Facebook | React.js: The Documentary https://www.youtube.com/watch?v=8pDqJVdNa44
 https://www.youtube.com/watch?v=8pDqJVdNa44

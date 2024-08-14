@@ -14,8 +14,10 @@
   - Support many browsers https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix . Add support for more.
   - PWA https://github.com/wekan/wekan/wiki/PWA
   - On-Premise:
+    - Linux amd64/arm64/s390x
+      - https://wekan.github.io/install/
+      - https://github.com/wekan/wekan/wiki/Raspberry-Pi 
     - Windows https://github.com/wekan/wekan/wiki/Offline
-    - Linux amd64/arm64/s390x https://github.com/wekan/wekan/wiki/Raspberry-Pi 
     - Mac https://github.com/wekan/wekan/wiki/Mac
 - Not like other software:
   - But note that design of all software changes often, when they are in active development.

@@ -1,5 +1,6 @@
 ## WeKan Design Principles
 
+- 2024-08 Design discussion here: https://github.com/wekan/wekan/discussions/5507
 - Original WeKan Design:
   - Kanban, the good parts. Like was done when figuring out best design for Swimlanes https://github.com/wekan/wekan/issues/955
   - Intuitive, easy to figure out, prevent messing up something https://github.com/wekan/wekan/wiki/Monkey-Proof-Software

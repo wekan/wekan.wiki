@@ -9,9 +9,10 @@
   - Not the exact design of Trello https://github.com/wekan/wekan/wiki/FAQ#why-does-wekan-look-so-different-now-compared-to--v09
   - Not so many duplicate menus and texts like Trello
   - Not so much empty space
-  - WeKan is FOSS with MIT license
-  - WeKan is Self-hosting
-  - WeKan has Swimlanes
+  - WeKan has:
+    - FOSS with MIT license
+    - On-Premise https://github.com/wekan/wekan/wiki/Offline
+    - Swimlanes
 - Some features like Trello:
   - Import from Trello
   - Shortcuts https://github.com/wekan/wekan/issues/1878

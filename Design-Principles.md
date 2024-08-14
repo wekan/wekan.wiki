@@ -8,15 +8,15 @@
   - Try to fix anything unexpected.
   - New features added there where it makes most sense. 
   - FOSS with MIT license
-  - On-Premise https://github.com/wekan/wekan/wiki/Offline
   - Swimlanes
   - All the use cases of WeKan feature/fix contributors
-  - Cross-platform. Support many CPU/OS/Browsers for Desktop and Mobile. Add support for more.
-    - https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
-    - https://github.com/wekan/wekan/wiki/PWA
-    - https://github.com/wekan/wekan/wiki/Offline
-    - https://github.com/wekan/wekan/wiki/Mac
-    - https://github.com/wekan/wekan/wiki/Raspberry-Pi
+  - Cross-platform. Support many CPU/OS/Browsers for Desktop and Mobile. 
+  - Support many browsers https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix . Add support for more.
+  - PWA https://github.com/wekan/wekan/wiki/PWA
+  - On-Premise:
+    - Windows https://github.com/wekan/wekan/wiki/Offline
+    - Linux amd64/arm64/s390x https://github.com/wekan/wekan/wiki/Raspberry-Pi 
+    - Mac https://github.com/wekan/wekan/wiki/Mac
 - Not like other software:
   - But note that design of all software changes often, when they are in active development.
 - Not bad parts of Trello:

@@ -6,6 +6,7 @@
 - Not the exact design of Trello https://github.com/wekan/wekan/wiki/FAQ#why-does-wekan-look-so-different-now-compared-to--v09 . Also not the exact design of any other software. But note that design of all software changes often, when they are in active development.
 - Some features NOT like Trello:
   - Not so many duplicate menus and texts like Trello
+  - Not so much empty space
 - Some features like Trello:
   - Import from Trello
   - Shortcuts https://github.com/wekan/wekan/issues/1878

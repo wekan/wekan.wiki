@@ -1,7 +1,7 @@
 ## WeKan Design Principles
 
-- Kanban, the good parts. Like was done when figuring out best design for Swimlanes https://github.com/wekan/wekan/issues/955
 - Original WeKan Design:
+  - Kanban, the good parts. Like was done when figuring out best design for Swimlanes https://github.com/wekan/wekan/issues/955
   - Intuitive, easy to figure out, prevent messing up something https://github.com/wekan/wekan/wiki/Monkey-Proof-Software
   - Polished UI/UX
   - Menu options are there where you would expect then to be.

@@ -1,6 +1,10 @@
 ## Videos about upgrading to Meteor 3
 
 - Storyteller
+  - 2024-08-23: TWIM 052: Year of TWIM in review. Planning of sometime having xet7 at show again. They recommended people to help xet7 when possible, xet7 is hitting some walls developing WeKan. https://www.youtube.com/watch?v=c5E3uZST4Vs
+  - 2024-08-20:
+    - Vazco interviewing Storyteller: How to approach building Open Source products? https://www.youtube.com/watch?v=j5BrTYcJDVc
+    - Meteor inteviewing Storyteller: Programmer, open source contributor, entrepreneur https://www.youtube.com/watch?v=dsp0_r8uJx8
   - 2024-07-15: WeKan Upgrades https://www.youtube.com/watch?v=Zjb3m9JsAD0
   - 2024-07-08: Upgrading Meteor examples https://www.youtube.com/watch?v=jzWXxOe93t4
   - Upcoming and past: https://www.youtube.com/@storytellercz/streams

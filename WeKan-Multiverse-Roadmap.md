@@ -265,8 +265,11 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
 
 ### FreePascal
 
-- Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/freepascal-router
-- Router and some webpage
+- Repo https://github.com/wekan/wami
+  - Some static pages
+- Previous:
+  - Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/freepascal-router
+  - Router and some webpage
 - Works at many retro and modern OS, but not at s390x that FreePascal does not support yet https://wiki.freepascal.org/ZSeries
 
 ### FreeDOS and Bash

@@ -1,6 +1,16 @@
+# Sandstorm at Debian and Ubuntu
+
+## Debian amd64
+
+Installing Sandstorm works normally
+
+## Ubuntu 24.04 amd64
+
+How to install Sandstorm: https://groups.google.com/g/sandstorm-dev/c/4JFhr7B7QZU
+
 ## Sandstorm Website
 
-[Sandstorm Website](https://sandstorm.io)
+[Sandstorm Website](https://sandstorm.org)
 
 If you have any grains at Sandstorm's **Oasis montly paid service**, please move those to self-hosted, because [only **Oasis grain hosting** part is shutting down](https://sandstorm.io/news/2019-09-15-shutting-down-oasis) - [HN](https://news.ycombinator.com/item?id=20979428). This does not affect any other parts like self-hosting at sandcats.io, App Market, updates, etc.
 

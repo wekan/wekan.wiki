@@ -1,10 +1,10 @@
 # Sandstorm at Debian and Ubuntu
 
-## Debian amd64
+### Debian amd64
 
 Installing Sandstorm works normally
 
-## Ubuntu 24.04 amd64
+### Ubuntu 24.04 amd64
 
 How to install Sandstorm: https://groups.google.com/g/sandstorm-dev/c/4JFhr7B7QZU
 

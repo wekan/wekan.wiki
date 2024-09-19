@@ -26,6 +26,7 @@ Ruby on Rails OmniAuth, that has Shibboleth and SAML:
 
 - https://github.com/omniauth/omniauth/wiki/List-of-Strategies
 - https://github.com/omniauth/omniauth
+- Recent SAML issue https://news.ycombinator.com/item?id=41586031
 
 The SSO Wall of Shame:
 

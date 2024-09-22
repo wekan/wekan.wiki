@@ -1,5 +1,9 @@
 # Sandstorm at Debian and Ubuntu
 
+### Sandstorm CloudFlare DNS settings
+
+https://github.com/sandstorm-io/sandstorm/issues/3714#issuecomment-2366866243
+
 ### Debian amd64
 
 Installing Sandstorm works normally

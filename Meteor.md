@@ -26,6 +26,8 @@
   - Upcoming and past: https://www.youtube.com/@storytellercz/streams
 - React.js
   - WeKan uses Blaze and Jade, not React.
+  - 2024-09-25:
+    - Meteor 3 React Compiler: https://x.com/FilipeNevola/status/1838911432282583432
   - 2024-08-02:
     - https://www.youtube.com/watch?v=NnT7AbVMnj4
     - https://thenewstack.io/after-a-decade-of-react-is-frontend-a-post-react-world-now/

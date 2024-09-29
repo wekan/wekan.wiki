@@ -1,6 +1,6 @@
 ## Meteor 3 Example Code
 
-- https://github.com/fredmaiaarantes/simpletasks
+- https://github.com/fredmaiaarantes/simpletasks MIT License
   - https://github.com/xet7/simpletasks
 - https://github.com/henriquealbert/meteor-with-prisma
   - https://github.com/xet7/meteor-with-prisma

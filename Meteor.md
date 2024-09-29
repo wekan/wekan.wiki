@@ -1,3 +1,12 @@
+## Meteor 3 Example Code
+
+- https://github.com/fredmaiaarantes/simpletasks
+  - https://github.com/xet7/simpletasks
+- https://github.com/henriquealbert/meteor-with-prisma
+  - https://github.com/xet7/meteor-with-prisma
+- https://github.com/henriquealbert/meteor-pnpm
+  - https://github.com/xet7/meteor-pnpm
+
 ## Videos about upgrading to Meteor 3
 
 - Storyteller

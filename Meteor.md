@@ -7,6 +7,19 @@
 - https://github.com/henriquealbert/meteor-pnpm
   - https://github.com/xet7/meteor-pnpm
 
+## Building Multi Platform Mobile Apps
+
+- TWIM 058: Building Multi Platform Mobile Apps https://www.youtube.com/watch?v=ZTtXRJTUCIU 
+- https://www.youtube.com/watch?v=ZTtXRJTUCIU
+- https://github.com/jamauro/pwa-kit
+- https://wekan.team/app/
+- https://github.com/wekan/wekan/wiki/PWA
+- Over 100 icons for different platforms https://github.com/wekan/wekan/blob/main/public/site.webmanifest
+
+## Tip to any programmers
+
+- Try to understand any error messages, and what to do to those errors
+
 ## Videos about upgrading to Meteor 3
 
 - Storyteller

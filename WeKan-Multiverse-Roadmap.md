@@ -10,6 +10,9 @@
   - Lazarus IDE https://www.lazarus-ide.org
     - FreePascal programming language https://www.freepascal.org
   - TigerBeetle database https://github.com/tigerbeetle/tigerbeetle/issues/2241
+- GUI requires porting to other OS
+  - BBC Basic https://www.bbcbasic.net/wiki/doku.php?id=converting_20programs_20from_20risc_20os_20to_20windows
+  - Tcl/Tk GUI does works at most OS
 
 ## Prototype Strategy
 

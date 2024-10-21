@@ -166,3 +166,9 @@ boards.example.com {
         reverse_proxy 192.168.100.3:3025
 }
 ```
+
+
+## Show HN: FTWA – Turn any website into an app
+
+- https://ftwa.mathix.dev
+- https://news.ycombinator.com/item?id=41843489

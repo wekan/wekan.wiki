@@ -1,10 +1,13 @@
 ## Meteor 3 Example Code
 
-- https://github.com/fredmaiaarantes/simpletasks MIT License
+- https://github.com/fredmaiaarantes/simpletasks
+  - MIT License
   - https://github.com/xet7/simpletasks
 - https://github.com/henriquealbert/meteor-with-prisma
+  - MIT License
   - https://github.com/xet7/meteor-with-prisma
 - https://github.com/henriquealbert/meteor-pnpm
+  - MIT License
   - https://github.com/xet7/meteor-pnpm
 
 ## Building Multi Platform Mobile Apps

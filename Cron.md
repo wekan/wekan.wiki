@@ -1,4 +1,4 @@
-WeKan has some memory leaks. This Cron script restarts wekan once every hour.
+WeKan has some memory leaks. To prevent WeKan becoming slow, this Cron script restarts WeKan Snap once every hour.
 
 1) Edit /root/hourly.sh
 

@@ -17,8 +17,10 @@ snap start wekan.wekan
 ```
 3) Save and exit nano: Ctrl-o Enter Ctrl-x Enter
 
-4) Edit cron:
+4) Make hourly.sh script executeable, and edit cron:
 ```
+chmod +x /root/hourly.sh
+
 export EDITOR=nano
 
 crontab -e

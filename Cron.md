@@ -14,6 +14,18 @@ nano /root/hourly.sh
 snap stop wekan.wekan
 
 snap start wekan.wekan
+
+# Wait 10 seconds
+sleep 10
+
+# Disable telemetry
+/snap/wekan/current/usr/bin/mongosh wekan --eval 'disableTelemetry();' --port 27019
+
+# Snap: Disable apparmor="DENIED" at syslog
+# https://github.com/wekan/wekan/issues/4855
+/snap/wekan/current/usr/bin/mongosh wekan \
+--eval 'db.adminCommand({ setParameter: 1, diagnosticDataCollectionEnabled: false});' \
+--port 27019
 ```
 3) Save and exit nano: Ctrl-o Enter Ctrl-x Enter
 

@@ -1,3 +1,5 @@
+(TODO: Try to integrate this inside WeKan Snap Candidate, or change code so that these would not be needed.)
+
 WeKan has some memory leaks. To prevent WeKan becoming slow, this Cron script restarts WeKan Snap once every hour.
 
 1) Edit /root/hourly.sh

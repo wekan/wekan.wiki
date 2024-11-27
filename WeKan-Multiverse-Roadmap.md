@@ -282,7 +282,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
 ### FreePascal
 
 - Repo https://github.com/wekan/wami
-  - Some static pages
+  - Some static pages. At upload page, uploading file now works.
 - Previous:
   - Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/freepascal-router
   - Router and some webpage
@@ -346,3 +346,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
 
 - https://github.com/josephernest/Swap
 - https://news.ycombinator.com/item?id=35991783
+
+### Ruby on Rails
+
+- https://github.com/wekan/weror . Password register and login works, there is workspaces and dragging cards, but no user management etc features yet.

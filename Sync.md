@@ -24,7 +24,7 @@ WeKan All Boards  | | [ZIP](https://github.com/wekan/wekan/issues/4902) | |
 From | Import | Export | Sync | In Progress
 ------------ | ------------- | ------------- | -------------  | -------------
 [Trello](https://github.com/wekan/wekan/wiki/Migrating-from-Trello) | JSON, [Feedback](https://github.com/wekan/wekan/issues/1467), [File Upload](https://github.com/wekan/wekan/issues/529) | | | [Attachments](https://github.com/wekan/wekan/issues/4877), [Sandstorm Attachments](https://github.com/wekan/wekan/issues/2893), [CheckLists UserId](https://github.com/wekan/wekan/issues/4417)
-[Jira](https://github.com/wekan/wekan/wiki/Jira) | | | |
+[Jira](https://github.com/wekan/wekan/wiki/Jira) | [Wish: Workflows](https://support.atlassian.com/jira-cloud-administration/docs/what-is-the-new-workflow-editor/) | | |
 [Asana](https://github.com/wekan/wekan/wiki/Asana) | | | |
 [Zenkit](https://github.com/wekan/wekan/wiki/ZenKit) | | | |
 

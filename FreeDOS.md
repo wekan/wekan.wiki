@@ -40,7 +40,6 @@ Controller: SoundBlaster 16
 Adaper 1: PCnet-FASTIII (NAT)
 ```
 ## Installing Internet
-
 ```
 fdimples
 ```
@@ -53,7 +52,7 @@ Networking / [X] FDNET
 Tab to OK
 
 After installing, reboot:
-``
+```
 reboot
 ```
 Starting Dillo webbrowser

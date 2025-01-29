@@ -1,6 +1,6 @@
 ## LDAP info
 
-- [LDAP sync script, that also correctly removes users](https://github.com/wekan/wekan/blob/main/ldap-sync/ldap-sync.py)
+- [LDAP sync script, that also correctly removes users](https://github.com/wekan/wekan/blob/main/docs/Login/ldap-sync/ldap-sync.py)
 - [LDAP AD Simple Auth](LDAP-AD-Simple-Auth) 2021-07-24 and related [Search Filter Settings](https://github.com/wekan/wekan/issues/3908#issuecomment-887545168):
 
 ```
@@ -52,7 +52,7 @@ sudo snap set wekan ldap-authentication-userdn='CN=LDAP-User,OU=Service Accounts
 sudo snap set wekan ldap-authentication-password='<password>'
 sudo snap set wekan ldap-log-enabled='true'
 sudo snap set wekan ldap-background-sync='true'
-sudo snap set wekan ldap-background-sync-interval='every 1 minute'
+sudo snap set wekan ldap-background-sync-interval='every 1 hours'
 sudo snap set wekan ldap-background-sync-keep-existant-users-updated='true'
 sudo snap set wekan ldap-background-sync-import-new-users='true'
 sudo snap set wekan ldap-encryption='false'
@@ -100,7 +100,7 @@ snap set wekan ldap-basedn='dc=example,dc=com'
 snap set wekan ldap-background-sync='true'
 snap set wekan ldap-background-sync-keep-existant-users-updated='true'
 snap set wekan ldap-background-sync-import-new-users='true'
-snap set wekan ldap-background-sync-interval='Every 1 minute'
+snap set wekan ldap-background-sync-interval='every 1 hours'
 snap set wekan ldap-merge-existing-users='true'
 snap set wekan ldap-user-search-field='uid'
 snap set wekan ldap-user-search-filter='(&(objectclass=person))'
@@ -121,7 +121,7 @@ sudo snap set wekan ldap-authentication-password='********'
 sudo snap set wekan ldap-authentication-userdn='cn=admin,dc=*******,dc=lan'
 sudo snap set wekan ldap-background-sync='true'
 sudo snap set wekan ldap-background-sync-import-new-users='true'
-sudo snap set wekan ldap-background-sync-interval='Every 1 minute'
+sudo snap set wekan ldap-background-sync-interval='every 1 hours'
 sudo snap set wekan ldap-basedn='dc=*****,dc=lan'
 sudo snap set wekan ldap-email-field='mail'
 sudo snap set wekan ldap-enable='true'
@@ -317,9 +317,9 @@ services:
       # example : LDAP_BACKGROUND_SYNC=true
       - LDAP_BACKGROUND_SYNC=false
       # LDAP_BACKGROUND_SYNC_INTERVAL : At which interval does the background task sync
-      # example : LDAP_BACKGROUND_SYNC_INTERVAL='every 15 minutes'
+      # example : LDAP_BACKGROUND_SYNC_INTERVAL='every 1 hours'
       # for more info: http://bunkat.github.io/later/parsers.html#text
-      - LDAP_BACKGROUND_SYNC_INTERVAL='every 1 hour'
+      - LDAP_BACKGROUND_SYNC_INTERVAL='every 1 hours'
       # LDAP_BACKGROUND_SYNC_KEEP_EXISTANT_USERS_UPDATED : 
       # example : LDAP_BACKGROUND_SYNC_KEEP_EXISTANT_USERS_UPDATED=true
       - LDAP_BACKGROUND_SYNC_KEEP_EXISTANT_USERS_UPDATED=false

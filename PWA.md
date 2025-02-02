@@ -83,7 +83,12 @@
 
 ## Fullscreen Android app with Caddy and WeKan Server
 
-These are mostly just notes to WeKan maintainer xet7 itself, how xet7 did get official WeKan Android Play Store app working at fullscreen of Android phone and Android tablet. Also at other app stores, more info at https://wekan.team/app/
+PWA style app at some app store (in this case: Android Play Store, Windows desktop Microsoft Store, Ubuntu Touch OpenStore, see https://wekan.team/app/ ) is like fullscreen webbrowser to URL, so updating backend (like Meteor 2 website, Meteor 3 website,
+ other web framework website) does not require releasing new app to app store. This does not use Cordova.
+App is created at website [pwabuilder.com](https://pwabuilder.com) .
+
+These are mostly just notes to WeKan maintainer xet7 itself, how xet7 did get official WeKan Android Play Store app working
+at fullscreen of Android phone and Android tablet. Also at other app stores, more info at 
 
 Related, for creating apps to other appstores: https://github.com/wekan/wekan/wiki/Browser-compatibility-matrix
 

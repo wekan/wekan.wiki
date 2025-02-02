@@ -16,6 +16,7 @@ DNS records:
 ```
 Caddyfile, proxy to KVM VM that is running Debian and Sandstorm:
 ```
+# Full domain where Sandstorm login is. Not subdomain. Not sub-url.
 *.example.com example.com {
         tls {
                 load /etc/caddy/certs

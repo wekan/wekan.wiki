@@ -98,7 +98,7 @@ Related, for creating apps to other appstores: https://github.com/wekan/wekan/wi
 - Web view (Custom Tabs did not work)
 - Fullscreen
 - Notifications [X] Enable
-- Signing key [X] Use mine
+- Signing key [X] Create new, or if already created, use mine, load from file
 - Version: 1.0.0.0 (next I used were 2.0.0.0, 3.0.0.0)
 - Version code: 1 (next I used were 2, 3)
 ```

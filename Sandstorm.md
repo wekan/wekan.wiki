@@ -46,6 +46,8 @@ othercompany.com {
         reverse_proxy 127.0.0.1:81
 }
 ```
+If having Sandstorm inside of KVM VM: https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Snap/Many-Snaps-on-LXC.md
+
 At /opt/sandstorm/sandstorm.conf is domain where Sandstorm login is, http port etc.
 ```
 SERVER_USER=sandstorm

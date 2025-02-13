@@ -1,5 +1,12 @@
 Info for Self-Hosted RocketChat Community Server, using RocketChat server Snap from https://snapcraft.io/rocketchat-server
 
+## Current version
+
+At 2025-02-13, it looks like newest available Snap version is from 2024-11-20.
+Newer version does not seem to be available for Snap yet.
+
+https://snapcraft.io/rocketchat-server
+
 ## Install snapd
 
 Linux:

@@ -1,3 +1,5 @@
+- At some cases [Hardened kernel may prevent creating new Wekan boards at Sandstorm](https://github.com/wekan/wekan/issues/1398)
+
 # Sandstorm at Debian and Ubuntu
 
 ### Sandstorm CloudFlare DNS settings

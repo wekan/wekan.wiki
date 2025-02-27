@@ -1,4 +1,4 @@
-
+Thinking about Bananagraph https://forum.lunduke.com/t/major-milestone-in-my-project/697
 
 ## 1. What is Monkey Proof Software?
 

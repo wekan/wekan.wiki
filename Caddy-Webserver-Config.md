@@ -1,5 +1,8 @@
 [Caddy 2 .well-known/assetlinks.json config for WeKan Android Play Store app](../PWA#fullscreen-android-app-with-caddy-and-wekan-server)
 
+- Give your PHP apps superpowers with FrankenPHP - Kévin Dunglas
+  - https://www.youtube.com/watch?v=nuxI6MSEMEg
+
 # CloudFlare DNS
 
 CNAME:

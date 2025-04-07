@@ -2,6 +2,8 @@ Also see: [Windows](Windows)
 
 [Other CPU/OS On-Premise WeKan install](https://github.com/wekan/wekan/wiki/Raspberry-Pi)
 
+[On Premise Internal network Email Notifications](https://github.com/wekan/wekan/wiki/Troubleshooting-Mail#on-premise-internal-network-email)
+
 ## Wekan Windows 64bit version On-Premise
 
 INFO ABOUT SETTINGS: https://github.com/wekan/wekan/issues/5591#issuecomment-2503681293

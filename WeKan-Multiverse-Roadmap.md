@@ -29,6 +29,9 @@
     - FreePascal https://github.com/wekan/wami
 - GUI
   - BBC Basic https://www.bbcbasic.net/wiki/doku.php?id=converting_20programs_20from_20risc_20os_20to_20windows
+  - Godot https://godotengine.org , https://github.com/godotengine/godot
+  - Redot https://www.redotengine.org , https://github.com/Redot-Engine/redot-engine
+  - HaxeUI https://haxeui.org
 
 ## Prototype Strategy
 

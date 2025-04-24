@@ -23,6 +23,10 @@
     - Gambas
     - Python Py4Web https://py4web.com
     - Ruby on Rails
+    - WeKan Studio https://github.com/wekan/wekanstudio
+- Works at AmigaOS 3.x/4.x/MorphOS/AROS, Win/Mac/Linux
+  - Web frameworks
+    - FreePascal https://github.com/wekan/wami
 - GUI
   - BBC Basic https://www.bbcbasic.net/wiki/doku.php?id=converting_20programs_20from_20risc_20os_20to_20windows
 

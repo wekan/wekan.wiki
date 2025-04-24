@@ -14,6 +14,7 @@
 
 - Works at s390x
   - Programming languages
+    - Node.js https://nodejs.org https://github.com/wekan/ferretdb/tree/main/node-deno-bun (not Deno or Bun)
     - C89 https://github.com/xet7/darkesthour
     - PHP https://github.com/wekan/php
     - Go  https://github.com/wekan/wekango

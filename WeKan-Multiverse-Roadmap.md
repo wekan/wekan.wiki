@@ -14,16 +14,16 @@
 
 - Works at s390x
   - Programming languages
-    - C89
-    - PHP
-    - Go
+    - C89 https://github.com/xet7/darkesthour
+    - PHP https://github.com/wekan/php
+    - Go  https://github.com/wekan/wekango
     - Tcl/Tk
   - Web Frameworks
     - V veb https://github.com/vlang/v/issues/18737
-    - Gambas
+    - Gambas https://github.com/wekan/hx/tree/main/prototypes/ui/gambas
     - Python Py4Web https://py4web.com
-    - Ruby on Rails
-    - WeKan Studio https://github.com/wekan/wekanstudio
+    - Ruby on Rails https://github.com/werot
+    - WeKan Studio  https://github.com/wekan/wekanstudio
 - Works at AmigaOS 3.x/4.x/MorphOS/AROS, Win/Mac/Linux
   - Web frameworks
     - FreePascal https://github.com/wekan/wami

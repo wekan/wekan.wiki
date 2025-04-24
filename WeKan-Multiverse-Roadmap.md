@@ -271,7 +271,7 @@ https://github.com/wekan/php/blob/main/page/allboardschar.php
   - Only test webpage. No actual features.
 
 ### Node.js 20, Bun and Deno
-- Repo https://github.com/wekan/wekan-node20
+- Repo https://github.com/wekan/ferretdb/tree/main/node-deno-bun
 - Features:
   - main.js makes database queries to many databases
   - Database drivers:

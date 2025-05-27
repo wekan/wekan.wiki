@@ -1,3 +1,10 @@
+## TODO
+
+- Maybe ask for POWER8/POWER9/POWER10 access?
+  - https://openpowerfoundation.org/hub/
+  - https://news.ycombinator.com/item?id=44087707
+  - https://github.com/vlang/v/issues/18737#issuecomment-2910799558
+
 ## About OpenPower
 
 - [OpenPOWER Foundation](https://openpowerfoundation.org)
